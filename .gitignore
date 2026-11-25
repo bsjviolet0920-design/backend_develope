@@ -1,8 +1,24 @@
+
+
+# Python
 .venv/
+venv/
 __pycache__/
 *.pyc
-.env
-firebase-key.json
+*.py[cod]
 
-# 테스트 로그인 파일
+# Environment variables
+.env
+.env.*
+
+# Firebase credentials
+firebase-key.json
+*firebase-key*.json
+
+# Test login files
 test_login.py
+test_firebase.py
+get_token.py
+
+# IDE
+.vscode/
