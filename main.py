@@ -5,11 +5,12 @@
 
 from fastapi import FastAPI, HTTPException, Depends
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
+from fastapi.middleware.cors import CORSMiddleware
 
 from pydantic import BaseModel, Field
 
 import re
-
+import auth
 from datetime import datetime, timezone
 from database import (
     get_user,
@@ -37,8 +38,20 @@ from database import (
 
 app = FastAPI()
 
-security = HTTPBearer()
+# CORS 설정
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:5000",
+        "https://sinna-anseong-app.web.app",
+        "https://sinna-anseong-app.firebaseapp.com",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
+security = HTTPBearer()
 
 # ==========================================
 # 3. Firebase 로그인 사용자 인증
@@ -118,6 +131,15 @@ class StampCreate(BaseModel):
 # QR 인증 요청 모델
 class QRVerify(BaseModel):
     token: str
+
+
+# SNS 로그인 요청 모델
+
+class SocialLoginRequest(BaseModel):
+    access_token: str | None = None
+    code: str | None = None
+    redirect_uri: str | None = None
+    state: str | None = None
 # ==========================================
 # 5. 서버 작동 확인
 # ==========================================
@@ -601,3 +623,66 @@ def check_owner_permission(
         "uid": current_user["uid"],
         "role": "owner"
     }
+
+# =========================
+# SNS 로그인 API
+# =========================
+
+@app.post("/auth/kakao")
+async def kakao_login(data: SocialLoginRequest):
+
+    try:
+        # 1. 카카오 액세스 토큰 발급 또는 전달받은 토큰 사용
+        access_token = await auth.get_kakao_access_token(
+            code=data.code,
+            redirect_uri=data.redirect_uri,
+            access_token=data.access_token
+        )
+
+        # 2. 카카오 사용자 정보 조회
+        profile = await auth.get_kakao_profile(access_token)
+
+        # 3. Firebase 사용자 확인 및 생성
+        result = auth.get_or_create_firebase_user(profile)
+
+        return result
+
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
+
+    except Exception as e:
+        print("카카오 로그인 오류:", str(e))
+        raise HTTPException(
+            status_code=500,
+            detail="카카오 로그인 처리 중 오류가 발생했습니다."
+        )
+
+
+@app.post("/auth/naver")
+async def naver_login(data: SocialLoginRequest):
+
+    try:
+        # 1. 네이버 액세스 토큰 발급 또는 전달받은 토큰 사용
+        access_token = await auth.get_naver_access_token(
+            code=data.code,
+            state=data.state,
+            access_token=data.access_token
+        )
+
+        # 2. 네이버 사용자 정보 조회
+        profile = await auth.get_naver_profile(access_token)
+
+        # 3. Firebase 사용자 확인 및 생성
+        result = auth.get_or_create_firebase_user(profile)
+
+        return result
+
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
+
+    except Exception as e:
+        print("네이버 로그인 오류:", str(e))
+        raise HTTPException(
+            status_code=500,
+            detail="네이버 로그인 처리 중 오류가 발생했습니다."
+        )
