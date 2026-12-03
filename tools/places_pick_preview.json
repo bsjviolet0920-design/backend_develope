@@ -1,0 +1,1866 @@
+{
+ "summary": {
+  "합계": 100,
+  "카테고리별": {
+   "식당": 70,
+   "카페": 30
+  },
+  "지역별": {
+   "고삼면": {
+    "후보": {
+     "식당": 25,
+     "카페": 8
+    },
+    "식당": 3,
+    "카페": 1
+   },
+   "공도읍": {
+    "후보": {
+     "식당": 532,
+     "카페": 109
+    },
+    "식당": 8,
+    "카페": 4
+   },
+   "금광면": {
+    "후보": {
+     "식당": 87,
+     "카페": 19
+    },
+    "식당": 4,
+    "카페": 1
+   },
+   "대덕면": {
+    "후보": {
+     "식당": 194,
+     "카페": 29
+    },
+    "식당": 5,
+    "카페": 2
+   },
+   "미양면": {
+    "후보": {
+     "식당": 70,
+     "카페": 10
+    },
+    "식당": 4,
+    "카페": 1
+   },
+   "보개면": {
+    "후보": {
+     "식당": 52,
+     "카페": 11
+    },
+    "식당": 4,
+    "카페": 1
+   },
+   "삼죽면": {
+    "후보": {
+     "식당": 58,
+     "카페": 18
+    },
+    "식당": 4,
+    "카페": 1
+   },
+   "서운면": {
+    "후보": {
+     "식당": 37,
+     "카페": 9
+    },
+    "식당": 3,
+    "카페": 1
+   },
+   "안성1동": {
+    "후보": {
+     "식당": 150,
+     "카페": 40
+    },
+    "식당": 5,
+    "카페": 3
+   },
+   "안성2동": {
+    "후보": {
+     "식당": 459,
+     "카페": 95
+    },
+    "식당": 6,
+    "카페": 4
+   },
+   "안성3동": {
+    "후보": {
+     "식당": 315,
+     "카페": 53
+    },
+    "식당": 6,
+    "카페": 3
+   },
+   "양성면": {
+    "후보": {
+     "식당": 120,
+     "카페": 23
+    },
+    "식당": 4,
+    "카페": 1
+   },
+   "원곡면": {
+    "후보": {
+     "식당": 160,
+     "카페": 46
+    },
+    "식당": 5,
+    "카페": 3
+   },
+   "일죽면": {
+    "후보": {
+     "식당": 133,
+     "카페": 38
+    },
+    "식당": 4,
+    "카페": 3
+   },
+   "죽산면": {
+    "후보": {
+     "식당": 141,
+     "카페": 27
+    },
+    "식당": 5,
+    "카페": 1
+   }
+  },
+  "업종별": {
+   "카페": 19,
+   "백반/한정식": 11,
+   "치킨": 8,
+   "빵/도넛": 8,
+   "국/탕/찌개류": 5,
+   "김밥/만두/분식": 5,
+   "중국집": 5,
+   "돼지고기 구이/찜": 4,
+   "소고기 구이/찜": 4,
+   "일식 카레/돈가스/덮밥": 3,
+   "횟집": 3,
+   "해산물 구이/찜": 3,
+   "피자": 3,
+   "아이스크림/빙수": 3,
+   "국수/칼국수": 2,
+   "닭/오리고기 구이/찜": 2,
+   "경양식": 2,
+   "기타 한식 음식점": 2,
+   "곱창 전골/구이": 2,
+   "냉면/밀면": 1,
+   "파스타/스테이크": 1,
+   "족발/보쌈": 1,
+   "일식 회/초밥": 1,
+   "그 외 기타 간이 음식점": 1,
+   "베트남식 전문": 1
+  },
+  "제외": {
+   "업종·상호·주소·좌표": 44,
+   "중복(상호+주소)": 22,
+   "같은 지역 같은 상호": 20
+  },
+  "seed": 2026
+ },
+ "places": [
+  {
+   "id": "sbiz-MA0101202307A0031985",
+   "name": "고향집",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "국수/칼국수",
+   "address": "경기도 안성시 고삼면 고삼호수로 15",
+   "district": "고삼면",
+   "latitude": 37.0827798161603,
+   "longitude": 127.262632348328,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202307A0031985"
+  },
+  {
+   "id": "sbiz-MA0101202507A0004257",
+   "name": "국민순대국안성고삼점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "국/탕/찌개류",
+   "address": "경기도 안성시 고삼면 안성맞춤대로 1932 1층",
+   "district": "고삼면",
+   "latitude": 37.0820442494365,
+   "longitude": 127.261134020419,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202507A0004257"
+  },
+  {
+   "id": "sbiz-MA0101202303A0109662",
+   "name": "별미옥진주냉면",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "냉면/밀면",
+   "address": "경기도 안성시 고삼면 안성맞춤대로 2056",
+   "district": "고삼면",
+   "latitude": 37.0932300791305,
+   "longitude": 127.259496416853,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202303A0109662"
+  },
+  {
+   "id": "sbiz-MA0101202507A0020273",
+   "name": "훗스테이크 안성점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "파스타/스테이크",
+   "address": "경기도 안성시 공도읍 용머리큰길 3 1층",
+   "district": "공도읍",
+   "latitude": 37.0066737063467,
+   "longitude": 127.169374547467,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202507A0020273"
+  },
+  {
+   "id": "sbiz-MA0101202510A0035507",
+   "name": "와플칸 안성공도점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "백반/한정식",
+   "address": "경기도 안성시 공도읍 공도로 132 1층",
+   "district": "공도읍",
+   "latitude": 37.0014752009522,
+   "longitude": 127.175081469904,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202510A0035507"
+  },
+  {
+   "id": "sbiz-MA010120220813059824",
+   "name": "101번지남산돈까스스타필드 안성점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "일식 카레/돈가스/덮밥",
+   "address": "경기도 안성시 공도읍 서동대로 3930-39",
+   "district": "공도읍",
+   "latitude": 36.9946377341035,
+   "longitude": 127.147251201667,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220813059824"
+  },
+  {
+   "id": "sbiz-MA0101202406A0174331",
+   "name": "칠곡해물손칼국수 공도점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "국수/칼국수",
+   "address": "경기도 안성시 공도읍 용머리큰길 33-58 1층",
+   "district": "공도읍",
+   "latitude": 37.00297616689,
+   "longitude": 127.165186959619,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202406A0174331"
+  },
+  {
+   "id": "sbiz-MA010120220813266524",
+   "name": "항아리보쌈",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "족발/보쌈",
+   "address": "경기도 안성시 공도읍 서동대로 4329",
+   "district": "공도읍",
+   "latitude": 37.0056706255341,
+   "longitude": 127.183438919302,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220813266524"
+  },
+  {
+   "id": "sbiz-MA010120220802918210",
+   "name": "불날개닭발",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "닭/오리고기 구이/찜",
+   "address": "경기도 안성시 공도읍 공도5로 54",
+   "district": "공도읍",
+   "latitude": 37.0019417459717,
+   "longitude": 127.1702740653,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220802918210"
+  },
+  {
+   "id": "sbiz-MA0101202411A0176136",
+   "name": "선세이션에프앤씨",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "일식 회/초밥",
+   "address": "경기도 안성시 공도읍 공도2로 3-14",
+   "district": "공도읍",
+   "latitude": 37.0011589174412,
+   "longitude": 127.169497129551,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202411A0176136"
+  },
+  {
+   "id": "sbiz-MA010120220802677082",
+   "name": "101번지남산돈까스",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "일식 카레/돈가스/덮밥",
+   "address": "경기도 안성시 공도읍 서동대로 3930-39 1층",
+   "district": "공도읍",
+   "latitude": 36.9946377341035,
+   "longitude": 127.147251201667,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220802677082"
+  },
+  {
+   "id": "sbiz-MA010120220806163643",
+   "name": "신차령산맥",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "돼지고기 구이/찜",
+   "address": "경기도 안성시 금광면 삼흥로 497",
+   "district": "금광면",
+   "latitude": 37.0164692001857,
+   "longitude": 127.368030433259,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220806163643"
+  },
+  {
+   "id": "sbiz-MA0101202305A0015408",
+   "name": "또;족발",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "치킨",
+   "address": "경기도 안성시 금광면 종합운동장로 125 1층",
+   "district": "금광면",
+   "latitude": 37.0093733106119,
+   "longitude": 127.326423745279,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202305A0015408"
+  },
+  {
+   "id": "sbiz-MA010120220814353560",
+   "name": "금광송어장",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "횟집",
+   "address": "경기도 안성시 금광면 진안로 258",
+   "district": "금광면",
+   "latitude": 36.9695457301012,
+   "longitude": 127.372307609507,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220814353560"
+  },
+  {
+   "id": "sbiz-MA010120220803184303",
+   "name": "김밥나라",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "김밥/만두/분식",
+   "address": "경기도 안성시 금광면 종합운동장로 137 1층",
+   "district": "금광면",
+   "latitude": 37.0104018847954,
+   "longitude": 127.325933761515,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220803184303"
+  },
+  {
+   "id": "sbiz-MA010120220801516347",
+   "name": "승차장휴게실",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "그 외 기타 간이 음식점",
+   "address": "경기도 안성시 대덕면 서동대로 4726",
+   "district": "대덕면",
+   "latitude": 37.0004288321919,
+   "longitude": 127.228712694456,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220801516347"
+  },
+  {
+   "id": "sbiz-MA0101202602A0035386",
+   "name": "새마을쭈꾸미",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "해산물 구이/찜",
+   "address": "경기도 안성시 대덕면 중앙로 88-10 1층",
+   "district": "대덕면",
+   "latitude": 37.011798987008,
+   "longitude": 127.23861213685,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202602A0035386"
+  },
+  {
+   "id": "sbiz-MA0101202507A0018806",
+   "name": "미쳐버린파닭&피치콜",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "치킨",
+   "address": "경기도 안성시 대덕면 대학10길 17 2층",
+   "district": "대덕면",
+   "latitude": 37.0018486849111,
+   "longitude": 127.226020612387,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202507A0018806"
+  },
+  {
+   "id": "sbiz-MA010120220810352672",
+   "name": "보스톡",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "베트남식 전문",
+   "address": "경기도 안성시 대덕면 중앙대학로 118 1층",
+   "district": "대덕면",
+   "latitude": 37.0010237411158,
+   "longitude": 127.223883594941,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220810352672"
+  },
+  {
+   "id": "sbiz-MA0101202406A0173566",
+   "name": "송일관",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "중국집",
+   "address": "경기도 안성시 대덕면 중앙대학로 146 1층",
+   "district": "대덕면",
+   "latitude": 36.9993347918271,
+   "longitude": 127.225956999641,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202406A0173566"
+  },
+  {
+   "id": "sbiz-MA010120220812965225",
+   "name": "동네밥집",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "백반/한정식",
+   "address": "경기도 안성시 미양면 미양로 235 1층",
+   "district": "미양면",
+   "latitude": 36.9700123165808,
+   "longitude": 127.201624616433,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220812965225"
+  },
+  {
+   "id": "sbiz-MA010120220813544769",
+   "name": "연흥분식",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "김밥/만두/분식",
+   "address": "경기도 안성시 미양면 안성맞춤대로 691",
+   "district": "미양면",
+   "latitude": 36.9777715438742,
+   "longitude": 127.26126022884,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220813544769"
+  },
+  {
+   "id": "sbiz-MA010120220801513021",
+   "name": "대물림안성장터국밥",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "국/탕/찌개류",
+   "address": "경기도 안성시 미양면 구례골길 170-17 1층",
+   "district": "미양면",
+   "latitude": 36.9838120732446,
+   "longitude": 127.251396660994,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220801513021"
+  },
+  {
+   "id": "sbiz-MA0101202409A0195118",
+   "name": "피치타임안성금화점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "피자",
+   "address": "경기도 안성시 미양면 안성맞춤대로 437",
+   "district": "미양면",
+   "latitude": 36.9608474735079,
+   "longitude": 127.24515658861,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202409A0195118"
+  },
+  {
+   "id": "sbiz-MA010120220801501463",
+   "name": "오두리식당",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "백반/한정식",
+   "address": "경기도 안성시 보개면 남사당로 312",
+   "district": "보개면",
+   "latitude": 37.0424943091623,
+   "longitude": 127.310569990513,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220801501463"
+  },
+  {
+   "id": "sbiz-MA010120220813029708",
+   "name": "장수돈까스",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "경양식",
+   "address": "경기도 안성시 보개면 서동대로 5804 1층",
+   "district": "보개면",
+   "latitude": 37.0240558200368,
+   "longitude": 127.331487451639,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220813029708"
+  },
+  {
+   "id": "sbiz-MA0101202512A0023501",
+   "name": "종가설렁탕",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "국/탕/찌개류",
+   "address": "경기도 안성시 보개면 보개원삼로 1211 1층",
+   "district": "보개면",
+   "latitude": 37.1049175035692,
+   "longitude": 127.311623406943,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202512A0023501"
+  },
+  {
+   "id": "sbiz-MA010120220801485201",
+   "name": "산야초효소가든",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "백반/한정식",
+   "address": "경기도 안성시 보개면 신장길 175",
+   "district": "보개면",
+   "latitude": 37.0458113428938,
+   "longitude": 127.273521303909,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220801485201"
+  },
+  {
+   "id": "sbiz-MA010120220801504440",
+   "name": "봉순대",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "국/탕/찌개류",
+   "address": "경기도 안성시 삼죽면 서동대로 6190",
+   "district": "삼죽면",
+   "latitude": 37.0452264381401,
+   "longitude": 127.363807677194,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220801504440"
+  },
+  {
+   "id": "sbiz-MA0101202507A0013931",
+   "name": "덕산흑염소",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "기타 한식 음식점",
+   "address": "경기도 안성시 삼죽면 보삼로 650",
+   "district": "삼죽면",
+   "latitude": 37.073302661035,
+   "longitude": 127.364155416018,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202507A0013931"
+  },
+  {
+   "id": "sbiz-MA010120220800374822",
+   "name": "불타는막창구이",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "곱창 전골/구이",
+   "address": "경기도 안성시 삼죽면 삼죽로 125 1층",
+   "district": "삼죽면",
+   "latitude": 37.0741239235911,
+   "longitude": 127.375303477578,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220800374822"
+  },
+  {
+   "id": "sbiz-MA0101202406A0247494",
+   "name": "오오엠엠피자펍",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "피자",
+   "address": "경기도 안성시 삼죽면 동아예대길 45 2층",
+   "district": "삼죽면",
+   "latitude": 37.0563757430671,
+   "longitude": 127.362804082857,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202406A0247494"
+  },
+  {
+   "id": "sbiz-MA010120220802940381",
+   "name": "일품짜장",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "중국집",
+   "address": "경기도 안성시 서운면 서미로 4 1층",
+   "district": "서운면",
+   "latitude": 36.9284364670129,
+   "longitude": 127.226421015433,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220802940381"
+  },
+  {
+   "id": "sbiz-MA010120220801479589",
+   "name": "양촌바베큐",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "돼지고기 구이/찜",
+   "address": "경기도 안성시 서운면 동양촌길 50-2",
+   "district": "서운면",
+   "latitude": 36.9473514889141,
+   "longitude": 127.276907387824,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220801479589"
+  },
+  {
+   "id": "sbiz-MA010120220801473927",
+   "name": "호반가든",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "백반/한정식",
+   "address": "경기도 안성시 서운면 청룡길 90-8",
+   "district": "서운면",
+   "latitude": 36.9091333120626,
+   "longitude": 127.285757297818,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220801473927"
+  },
+  {
+   "id": "sbiz-MA010120220813719108",
+   "name": "수민네닭갈비",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "닭/오리고기 구이/찜",
+   "address": "경기도 안성시 중앙로426번길 8",
+   "district": "안성1동",
+   "latitude": 37.0063615957016,
+   "longitude": 127.27380684238,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220813719108"
+  },
+  {
+   "id": "sbiz-MA010120220803169154",
+   "name": "두찜경기 안성점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "돼지고기 구이/찜",
+   "address": "경기도 안성시 중앙로419번길 53 1층",
+   "district": "안성1동",
+   "latitude": 37.009145749238,
+   "longitude": 127.273884243332,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220803169154"
+  },
+  {
+   "id": "sbiz-MA0101202406A0479855",
+   "name": "초이분식",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "김밥/만두/분식",
+   "address": "경기도 안성시 중앙로419번길 53",
+   "district": "안성1동",
+   "latitude": 37.009145749238,
+   "longitude": 127.273884243332,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202406A0479855"
+  },
+  {
+   "id": "sbiz-MA0101202608A0040418",
+   "name": "대박생선구이",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "백반/한정식",
+   "address": "경기도 안성시 중앙로400번길 23 1층",
+   "district": "안성1동",
+   "latitude": 37.0061512460518,
+   "longitude": 127.271233192458,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202608A0040418"
+  },
+  {
+   "id": "sbiz-MA010120220801464151",
+   "name": "함지박",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "백반/한정식",
+   "address": "경기도 안성시 강변로 131",
+   "district": "안성1동",
+   "latitude": 37.0034899907686,
+   "longitude": 127.276470464238,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220801464151"
+  },
+  {
+   "id": "sbiz-MA010120220806928067",
+   "name": "솔트밋",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "피자",
+   "address": "경기도 안성시 장기로69번길 48 1층",
+   "district": "안성2동",
+   "latitude": 37.0063329732903,
+   "longitude": 127.270570950761,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220806928067"
+  },
+  {
+   "id": "sbiz-MA0101202411A0097838",
+   "name": "안성맞춤솥뚜껑매운탕",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "해산물 구이/찜",
+   "address": "경기도 안성시 안성맞춤대로 903 1층",
+   "district": "안성2동",
+   "latitude": 36.9950356744431,
+   "longitude": 127.269587290303,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202411A0097838"
+  },
+  {
+   "id": "sbiz-MA010120220813384593",
+   "name": "이차돌 안성아양점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "소고기 구이/찜",
+   "address": "경기도 안성시 아양2로 100 1층",
+   "district": "안성2동",
+   "latitude": 37.0112187212985,
+   "longitude": 127.257565629366,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220813384593"
+  },
+  {
+   "id": "sbiz-MA010120220801531730",
+   "name": "안성한우프라자",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "소고기 구이/찜",
+   "address": "경기도 안성시 안성맞춤대로 833",
+   "district": "안성2동",
+   "latitude": 36.988722886275,
+   "longitude": 127.267913790827,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220801531730"
+  },
+  {
+   "id": "sbiz-MA0101202406A0014005",
+   "name": "치맥킹안성석정점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "치킨",
+   "address": "경기도 안성시 중앙로 274-36",
+   "district": "안성2동",
+   "latitude": 37.0102417472331,
+   "longitude": 127.259315142053,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202406A0014005"
+  },
+  {
+   "id": "sbiz-MA0101202608A0016638",
+   "name": "제주횟집",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "횟집",
+   "address": "경기도 안성시 아양2로 106",
+   "district": "안성2동",
+   "latitude": 37.0117314535398,
+   "longitude": 127.257971861912,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202608A0016638"
+  },
+  {
+   "id": "sbiz-MA010120220813430612",
+   "name": "사쿠사쿠",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "일식 카레/돈가스/덮밥",
+   "address": "경기도 안성시 비룡로 17 1층",
+   "district": "안성3동",
+   "latitude": 37.0141210622816,
+   "longitude": 127.265351100763,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220813430612"
+  },
+  {
+   "id": "sbiz-MA0101202608A0024082",
+   "name": "오늘통닭",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "치킨",
+   "address": "경기도 안성시 대학로 85 1층",
+   "district": "안성3동",
+   "latitude": 37.0159109172787,
+   "longitude": 127.266818106639,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202608A0024082"
+  },
+  {
+   "id": "sbiz-MA010120220805386621",
+   "name": "짬뽕지존 안성점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "중국집",
+   "address": "경기도 안성시 안성맞춤대로 1353",
+   "district": "안성3동",
+   "latitude": 37.0322147740608,
+   "longitude": 127.261244296396,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220805386621"
+  },
+  {
+   "id": "sbiz-MA010120220810103491",
+   "name": "호식이두마리치킨안성 2호점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "치킨",
+   "address": "경기도 안성시 중앙로367번길 72-21 1층",
+   "district": "안성3동",
+   "latitude": 37.0108403232152,
+   "longitude": 127.269710516022,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220810103491"
+  },
+  {
+   "id": "sbiz-MA0101202604A0035292",
+   "name": "훌랄라참숯바베큐치킨당왕1점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "치킨",
+   "address": "경기도 안성시 비룡로 26",
+   "district": "안성3동",
+   "latitude": 37.0146089453253,
+   "longitude": 127.264768493924,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202604A0035292"
+  },
+  {
+   "id": "sbiz-MA0101202608A0025543",
+   "name": "카라케어푸드지점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "백반/한정식",
+   "address": "경기도 안성시 비룡2길 33 1층",
+   "district": "안성3동",
+   "latitude": 37.0156235087912,
+   "longitude": 127.266401342148,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202608A0025543"
+  },
+  {
+   "id": "sbiz-MA0101202406A0252627",
+   "name": "덕미리흑염소전문",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "기타 한식 음식점",
+   "address": "경기도 안성시 양성면 한내로 9 1층",
+   "district": "양성면",
+   "latitude": 37.061174568635,
+   "longitude": 127.196165161747,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202406A0252627"
+  },
+  {
+   "id": "sbiz-MA010120220801497971",
+   "name": "기사식당",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "백반/한정식",
+   "address": "경기도 안성시 양성면 양성로 79",
+   "district": "양성면",
+   "latitude": 37.0646226872298,
+   "longitude": 127.197961834031,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220801497971"
+  },
+  {
+   "id": "sbiz-MA010120220813012160",
+   "name": "한우소머리국밥",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "국/탕/찌개류",
+   "address": "경기도 안성시 양성면 노곡길 37-30 2층",
+   "district": "양성면",
+   "latitude": 37.1094060274844,
+   "longitude": 127.245949631623,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220813012160"
+  },
+  {
+   "id": "sbiz-MA0101202509A0041342",
+   "name": "대박식당",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "백반/한정식",
+   "address": "경기도 안성시 양성면 안성맞춤대로 2289-9 1층",
+   "district": "양성면",
+   "latitude": 37.1083423127077,
+   "longitude": 127.246171200632,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202509A0041342"
+  },
+  {
+   "id": "sbiz-MA010120220802512672",
+   "name": "돈가스회관",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "경양식",
+   "address": "경기도 안성시 원곡면 천덕산로 636",
+   "district": "원곡면",
+   "latitude": 37.0781505098325,
+   "longitude": 127.153530365719,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220802512672"
+  },
+  {
+   "id": "sbiz-MA0101202604A0041047",
+   "name": "비비큐치킨안성원곡점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "치킨",
+   "address": "경기도 안성시 원곡면 가천중앙3길 14",
+   "district": "원곡면",
+   "latitude": 37.0385516934063,
+   "longitude": 127.127935460387,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202604A0041047"
+  },
+  {
+   "id": "sbiz-MA010120220805120302",
+   "name": "성은각",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "중국집",
+   "address": "경기도 안성시 원곡면 천덕산로 634",
+   "district": "원곡면",
+   "latitude": 37.0783759803406,
+   "longitude": 127.153373376007,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220805120302"
+  },
+  {
+   "id": "sbiz-MA010120220803927339",
+   "name": "미성삼색장어어죽",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "백반/한정식",
+   "address": "경기도 안성시 원곡면 청원로 1889 1층",
+   "district": "원곡면",
+   "latitude": 37.0358220060926,
+   "longitude": 127.127402612731,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220803927339"
+  },
+  {
+   "id": "sbiz-MA0101202608A0045979",
+   "name": "쭈꾸미대마왕",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "해산물 구이/찜",
+   "address": "경기도 안성시 원곡면 만세로 1389 1층",
+   "district": "원곡면",
+   "latitude": 37.0383320004387,
+   "longitude": 127.131082325024,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202608A0045979"
+  },
+  {
+   "id": "sbiz-MA010120220806355274",
+   "name": "채담한우촌",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "소고기 구이/찜",
+   "address": "경기도 안성시 일죽면 금일로 60 1층",
+   "district": "일죽면",
+   "latitude": 37.0581705614513,
+   "longitude": 127.476895028499,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220806355274"
+  },
+  {
+   "id": "sbiz-MA010120220802403423",
+   "name": "마당오리",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "돼지고기 구이/찜",
+   "address": "경기도 안성시 일죽면 금일로 398 1층",
+   "district": "일죽면",
+   "latitude": 37.087366744615,
+   "longitude": 127.476459290773,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220802403423"
+  },
+  {
+   "id": "sbiz-MA0101202512A0022160",
+   "name": "명품짬뽕나라",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "중국집",
+   "address": "경기도 안성시 일죽면 금일로 457-8 1층",
+   "district": "일죽면",
+   "latitude": 37.0927331730163,
+   "longitude": 127.477426474986,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202512A0022160"
+  },
+  {
+   "id": "sbiz-MA010120220809761787",
+   "name": "아이벗치킨",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "치킨",
+   "address": "경기도 안성시 일죽면 주래본죽로 46-4",
+   "district": "일죽면",
+   "latitude": 37.0930947481908,
+   "longitude": 127.479374664981,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220809761787"
+  },
+  {
+   "id": "sbiz-MA0101202506A0038182",
+   "name": "숙이네분식",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "김밥/만두/분식",
+   "address": "경기도 안성시 죽산면 죽주로 283 1층",
+   "district": "죽산면",
+   "latitude": 37.0763662002677,
+   "longitude": 127.426369835293,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202506A0038182"
+  },
+  {
+   "id": "sbiz-MA010120220803788708",
+   "name": "옛날막창소갈비살",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "곱창 전골/구이",
+   "address": "경기도 안성시 죽산면 중서길 5 1층",
+   "district": "죽산면",
+   "latitude": 37.0753168087311,
+   "longitude": 127.422495508247,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220803788708"
+  },
+  {
+   "id": "sbiz-MA0101202607A0078382",
+   "name": "우리는횟집",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "횟집",
+   "address": "경기도 안성시 죽산면 중부길 38 1층",
+   "district": "죽산면",
+   "latitude": 37.0765288083324,
+   "longitude": 127.42373925738,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202607A0078382"
+  },
+  {
+   "id": "sbiz-MA010120220807941257",
+   "name": "죽산분식",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "김밥/만두/분식",
+   "address": "경기도 안성시 죽산면 죽주로 256",
+   "district": "죽산면",
+   "latitude": 37.0749789687683,
+   "longitude": 127.423741878687,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220807941257"
+  },
+  {
+   "id": "sbiz-MA010120220806748806",
+   "name": "그램그램동 안성점",
+   "category": "식당",
+   "tags": [
+    "맛집"
+   ],
+   "description": "소고기 구이/찜",
+   "address": "경기도 안성시 죽산면 죽주로 302",
+   "district": "죽산면",
+   "latitude": 37.0765660657447,
+   "longitude": 127.428417668431,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220806748806"
+  },
+  {
+   "id": "sbiz-MA0101202303A0065299",
+   "name": "타임슬로우",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 고삼면 안성맞춤대로 2092 2층",
+   "district": "고삼면",
+   "latitude": 37.0963045815549,
+   "longitude": 127.258640755046,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202303A0065299"
+  },
+  {
+   "id": "sbiz-MA010120220813998447",
+   "name": "파렛트",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 공도읍 기업단지로 72",
+   "district": "공도읍",
+   "latitude": 37.0033540928418,
+   "longitude": 127.158974842873,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220813998447"
+  },
+  {
+   "id": "sbiz-MA0101202409A0042821",
+   "name": "요거트아이스크림의정석 안성공도점",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "아이스크림/빙수",
+   "address": "경기도 안성시 공도읍 공도4로 23 1층",
+   "district": "공도읍",
+   "latitude": 37.0019407285186,
+   "longitude": 127.170981852496,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202409A0042821"
+  },
+  {
+   "id": "sbiz-MA010120220808413654",
+   "name": "카페미얌",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 공도읍 공도3로 10 1층",
+   "district": "공도읍",
+   "latitude": 37.0005982999739,
+   "longitude": 127.17085526639,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220808413654"
+  },
+  {
+   "id": "sbiz-MA010120220808442125",
+   "name": "비알배스킨라빈스안성스타필드 코리아",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "아이스크림/빙수",
+   "address": "경기도 안성시 공도읍 서동대로 3930-39 2층",
+   "district": "공도읍",
+   "latitude": 36.9946377341035,
+   "longitude": 127.147251201667,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220808442125"
+  },
+  {
+   "id": "sbiz-MA010120220801480559",
+   "name": "향기",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 금광면 진안로 941",
+   "district": "금광면",
+   "latitude": 36.996736043857,
+   "longitude": 127.327931241128,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220801480559"
+  },
+  {
+   "id": "sbiz-MA0101202307A0032540",
+   "name": "소미담",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "빵/도넛",
+   "address": "경기도 안성시 대덕면 서동대로 5047 1층",
+   "district": "대덕면",
+   "latitude": 37.0237161557738,
+   "longitude": 127.257798858833,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202307A0032540"
+  },
+  {
+   "id": "sbiz-MA010120220801513804",
+   "name": "불러썸",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 대덕면 대학10길 16",
+   "district": "대덕면",
+   "latitude": 37.001623073715,
+   "longitude": 127.226199699694,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220801513804"
+  },
+  {
+   "id": "sbiz-MA010120220803538591",
+   "name": "카페정거장",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 미양면 제2공단2길 116",
+   "district": "미양면",
+   "latitude": 36.9765878213103,
+   "longitude": 127.254483884718,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220803538591"
+  },
+  {
+   "id": "sbiz-MA010120220800640605",
+   "name": "웅S",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 보개면 남사당로 198-4 2층",
+   "district": "보개면",
+   "latitude": 37.0306772380299,
+   "longitude": 127.31209532143,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220800640605"
+  },
+  {
+   "id": "sbiz-MA010120220802953206",
+   "name": "줄리앙와플",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "빵/도넛",
+   "address": "경기도 안성시 삼죽면 동아예대길 45",
+   "district": "삼죽면",
+   "latitude": 37.0563757430671,
+   "longitude": 127.362804082857,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220802953206"
+  },
+  {
+   "id": "sbiz-MA0101202504A0007267",
+   "name": "판야커피안성공단점",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 서운면 제3공단1길 68-31 1층",
+   "district": "서운면",
+   "latitude": 36.9735041534069,
+   "longitude": 127.267669517857,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202504A0007267"
+  },
+  {
+   "id": "sbiz-MA0101202607A0079417",
+   "name": "숲속호두 안성점",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "빵/도넛",
+   "address": "경기도 안성시 남파로 289 1층",
+   "district": "안성1동",
+   "latitude": 37.0093356859836,
+   "longitude": 127.27745791538,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202607A0079417"
+  },
+  {
+   "id": "sbiz-MA010120220800082825",
+   "name": "프레이그런트디",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "빵/도넛",
+   "address": "경기도 안성시 혜산로 37-24 1층",
+   "district": "안성1동",
+   "latitude": 37.0126570389807,
+   "longitude": 127.275144072947,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220800082825"
+  },
+  {
+   "id": "sbiz-MA010120220813676374",
+   "name": "유나",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 중앙로400번길 13 1층",
+   "district": "안성1동",
+   "latitude": 37.0065476917514,
+   "longitude": 127.271245836379,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220813676374"
+  },
+  {
+   "id": "sbiz-MA010120220803707208",
+   "name": "던킨 안성아양점",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "빵/도넛",
+   "address": "경기도 안성시 아양1길 18 1층",
+   "district": "안성2동",
+   "latitude": 37.0091125249649,
+   "longitude": 127.256491122406,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220803707208"
+  },
+  {
+   "id": "sbiz-MA0101202409A0047064",
+   "name": "나여!못된찹쌀꽈배기",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "빵/도넛",
+   "address": "경기도 안성시 안성맞춤대로 792 1층",
+   "district": "안성2동",
+   "latitude": 36.9847126481503,
+   "longitude": 127.268101907483,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202409A0047064"
+  },
+  {
+   "id": "sbiz-MA010120220811676583",
+   "name": "신세계푸드이베이커리 안성점",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "빵/도넛",
+   "address": "경기도 안성시 중앙로 246 1층",
+   "district": "안성2동",
+   "latitude": 37.0127180488065,
+   "longitude": 127.255930185868,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220811676583"
+  },
+  {
+   "id": "sbiz-MA0106202201A0361781",
+   "name": "모노커피에반하다",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 중앙로 364",
+   "district": "안성2동",
+   "latitude": 37.0078725065205,
+   "longitude": 127.267172018772,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0106202201A0361781"
+  },
+  {
+   "id": "sbiz-MA0101202608A0090111",
+   "name": "요거트월드 안성점",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "아이스크림/빙수",
+   "address": "경기도 안성시 중앙1길 19 1층",
+   "district": "안성3동",
+   "latitude": 37.0077729174208,
+   "longitude": 127.271351310089,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202608A0090111"
+  },
+  {
+   "id": "sbiz-MA010120220805695152",
+   "name": "미고",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 비룡로 26",
+   "district": "안성3동",
+   "latitude": 37.0146089453253,
+   "longitude": 127.264768493924,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220805695152"
+  },
+  {
+   "id": "sbiz-MA010120220813458301",
+   "name": "달달공작소",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 안성맞춤대로 1153-1 1층",
+   "district": "안성3동",
+   "latitude": 37.0154222135901,
+   "longitude": 127.267760282321,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220813458301"
+  },
+  {
+   "id": "sbiz-MA010120220810438248",
+   "name": "양성다방",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 양성면 읍내길 17 1층",
+   "district": "양성면",
+   "latitude": 37.059491831835,
+   "longitude": 127.194789155489,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220810438248"
+  },
+  {
+   "id": "sbiz-MA010120220802740135",
+   "name": "이디알베이커리카페",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "빵/도넛",
+   "address": "경기도 안성시 원곡면 만세로 1421-13 1층",
+   "district": "원곡면",
+   "latitude": 37.0357195536086,
+   "longitude": 127.130470888868,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220802740135"
+  },
+  {
+   "id": "sbiz-MA0101202406A0180671",
+   "name": "버스커",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 원곡면 갈월길 23-18 2층",
+   "district": "원곡면",
+   "latitude": 37.0538653729694,
+   "longitude": 127.161272415449,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202406A0180671"
+  },
+  {
+   "id": "sbiz-MA0101202406A0299933",
+   "name": "보보커피",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 원곡면 청원로 1881 1층",
+   "district": "원곡면",
+   "latitude": 37.0362100462585,
+   "longitude": 127.126863750303,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202406A0299933"
+  },
+  {
+   "id": "sbiz-MA0101202603A0026769",
+   "name": "다인커피숍",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 일죽면 주래본죽로 41-1 1층",
+   "district": "일죽면",
+   "latitude": 37.0935544587047,
+   "longitude": 127.47933256815,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202603A0026769"
+  },
+  {
+   "id": "sbiz-MA010120220801519219",
+   "name": "초아커피숍",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 일죽면 금일로 475",
+   "district": "일죽면",
+   "latitude": 37.0942150321357,
+   "longitude": 127.478639336449,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220801519219"
+  },
+  {
+   "id": "sbiz-MA010120220814339807",
+   "name": "낡은백지의작은커피가게",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 일죽면 금일로 505 2층",
+   "district": "일죽면",
+   "latitude": 37.0967258790993,
+   "longitude": 127.479408788942,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA010120220814339807"
+  },
+  {
+   "id": "sbiz-MA0101202411A0131824",
+   "name": "요거프레소죽산 터미널점",
+   "category": "카페",
+   "tags": [
+    "카페"
+   ],
+   "description": "카페",
+   "address": "경기도 안성시 죽산면 죽주로 290 1층",
+   "district": "죽산면",
+   "latitude": 37.0761102649256,
+   "longitude": 127.427380507547,
+   "is_active": true,
+   "is_partner": false,
+   "source": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+   "source_id": "MA0101202411A0131824"
+  }
+ ]
+}
